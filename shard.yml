@@ -1,0 +1,10 @@
+name: ara4833
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Knitting & Crochet Guide — Interactive knitting & crochet guide with educational guidance, myths and truths and FAQs (ARA 4833, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4833:
+    main: src/main.cr
