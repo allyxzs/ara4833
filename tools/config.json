@@ -1,0 +1,33 @@
+{
+ "n": 4833,
+ "name": "Knitting & Crochet Guide",
+ "function": "Interactive knitting & crochet guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ee964b",
+ "layout": "rail",
+ "port": 48330,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (rows and swatches)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 96 L86 26 M46 96 L96 34\" stroke=\"#ee964b\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"24\" r=\"7\" fill=\"#ee964b\"/><circle cx=\"98\" cy=\"32\" r=\"6\" fill=\"#ee964b\"/><path d=\"M28 70 q12 -12 24 0 q12 12 24 0 M28 86 q12 -12 24 0 q12 12 24 0\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"4\"/></svg>"
+}
